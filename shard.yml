@@ -1,0 +1,10 @@
+name: ara5726
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Document Digitization Organizer — document digitization organizer with cards, collections, records and shared responsibilities (ARA 5726, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5726:
+    main: src/main.cr
